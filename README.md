@@ -39,29 +39,11 @@ full list in [aeo.md](./aeo.md#videos).
 
 a generative engine takes a question, pulls in sources, writes one answer, and credits some of them. getting into that credited set is the whole game. the geo paper frames it the same way: engines gather information from multiple sources and summarize it with an llm ([arxiv 2311.09735](https://arxiv.org/abs/2311.09735)).
 
-```mermaid
-sequenceDiagram
-  participant U as buyer
-  participant E as answer engine
-  participant W as web + index
-  U->>E: asks a question
-  E->>W: retrieves candidate sources
-  W-->>E: pages, docs, threads, videos
-  E->>E: summarizes with an llm
-  E-->>U: one answer + citations
-  Note over U,W: aeo = being in the sources the engine picks
-```
+<img src="./assets/answer.svg" alt="how an answer gets built: buyer asks, engine retrieves from the web, summarizes, returns one answer with citations" width="100%">
 
 ## the loop
 
-```mermaid
-flowchart LR
-  A[pick buyer prompts] --> B[run on chatgpt, perplexity, claude, gemini]
-  B --> C[see who gets named + which sources get cited]
-  C --> D[fix content and third-party gaps]
-  D --> E[rerun the same prompts]
-  E --> C
-```
+<img src="./assets/loop.svg" alt="the loop: pick prompts, run, see who is cited, fix gaps, rerun" width="100%">
 
 keep the prompt list fixed so you can compare runs. [openaeo](https://github.com/wespreadjam/openaeo) is an open-source claude skill that runs aeo audits.
 
@@ -73,39 +55,13 @@ keep the prompt list fixed so you can compare runs. [openaeo](https://github.com
 - for crawler access, read the official docs: [google ai features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [openai crawlers](https://developers.openai.com/api/docs/bots), [perplexity crawlers](https://docs.perplexity.ai/docs/resources/perplexity-crawlers).
 - [llms.txt](https://llmstxt.org/) is a proposed convention: a markdown file at your site root that describes the site for llms.
 
-```mermaid
-mindmap
-  root((aeo))
-    learn
-      guides
-      videos
-    do
-      citation tactics
-      llms.txt
-      crawler access
-    check
-      official docs
-      papers
-      openaeo audits
-```
+<img src="./assets/mindmap.svg" alt="aeo map: learn, do, check" width="100%">
 
 ## why it matters
 
 - google searches ended with no click 68% of the time in the us in jan to apr 2026, up from 60% in 2024. [sparktoro via search engine land](https://searchengineland.com/google-zero-click-searches-2026-study-479717)
 
-```mermaid
-pie showData title us google searches, jan to apr 2026 (%)
-  "ended with no click" : 68
-  "led to a click" : 32
-```
-
-```mermaid
-xychart-beta
-  title "us google searches that ended with no click (%)"
-  x-axis ["2024", "jan-apr 2026"]
-  y-axis "% of searches" 0 --> 100
-  bar [60, 68]
-```
+<img src="./assets/zero-click.svg" alt="US google searches with no click: 68% in jan to apr 2026, up from 60% in 2024" width="100%">
 
 ## pick a reading path
 
