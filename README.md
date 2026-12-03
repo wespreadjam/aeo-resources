@@ -40,7 +40,6 @@ full list in [aeo.md](./aeo.md#videos).
 a generative engine takes a question, pulls in sources, writes one answer, and credits some of them. getting into that credited set is the whole game. the geo paper frames it the same way: engines gather information from multiple sources and summarize it with an llm ([arxiv 2311.09735](https://arxiv.org/abs/2311.09735)).
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#c9d0f6','primaryTextColor':'#2e2d39','primaryBorderColor':'#2e2d39','lineColor':'#2e2d39','secondaryColor':'#d1e5bb','tertiaryColor':'#f4d9ba','pie1':'#c9d0f6','pie2':'#f4c4cc'}}}%%
 sequenceDiagram
   participant U as buyer
   participant E as answer engine
@@ -56,7 +55,6 @@ sequenceDiagram
 ## the loop
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#c9d0f6','primaryTextColor':'#2e2d39','primaryBorderColor':'#2e2d39','lineColor':'#2e2d39','secondaryColor':'#d1e5bb','tertiaryColor':'#f4d9ba','pie1':'#c9d0f6','pie2':'#f4c4cc'}}}%%
 flowchart LR
   A[pick buyer prompts] --> B[run on chatgpt, perplexity, claude, gemini]
   B --> C[see who gets named + which sources get cited]
@@ -76,7 +74,6 @@ keep the prompt list fixed so you can compare runs. [openaeo](https://github.com
 - [llms.txt](https://llmstxt.org/) is a proposed convention: a markdown file at your site root that describes the site for llms.
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#c9d0f6','primaryTextColor':'#2e2d39','primaryBorderColor':'#2e2d39','lineColor':'#2e2d39','secondaryColor':'#d1e5bb','tertiaryColor':'#f4d9ba','pie1':'#c9d0f6','pie2':'#f4c4cc'}}}%%
 mindmap
   root((aeo))
     learn
@@ -97,14 +94,12 @@ mindmap
 - google searches ended with no click 68% of the time in the us in jan to apr 2026, up from 60% in 2024. [sparktoro via search engine land](https://searchengineland.com/google-zero-click-searches-2026-study-479717)
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#c9d0f6','primaryTextColor':'#2e2d39','primaryBorderColor':'#2e2d39','lineColor':'#2e2d39','secondaryColor':'#d1e5bb','tertiaryColor':'#f4d9ba','pie1':'#c9d0f6','pie2':'#f4c4cc'}}}%%
 pie showData title us google searches, jan to apr 2026 (%)
   "ended with no click" : 68
   "led to a click" : 32
 ```
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#c9d0f6','primaryTextColor':'#2e2d39','primaryBorderColor':'#2e2d39','lineColor':'#2e2d39','secondaryColor':'#d1e5bb','tertiaryColor':'#f4d9ba','pie1':'#c9d0f6','pie2':'#f4c4cc'}}}%%
 xychart-beta
   title "us google searches that ended with no click (%)"
   x-axis ["2024", "jan-apr 2026"]
