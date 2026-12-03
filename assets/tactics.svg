@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="three tactics studied in the geo paper: add statistics, cite sources, add quotations">
+  <rect width="1200" height="300" rx="16" fill="#0b0b0f"/>
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="48" font-size="24" font-weight="700" fill="#ffffff">tactics tested in the geo paper (aggarwal et al, kdd 2024)</text>
+    <rect x="50" y="80" width="330" height="150" rx="14" fill="#1e293b" stroke="#6366f1"/>
+    <text x="215" y="140" font-size="26" font-weight="700" fill="#a5b4fc">add statistics</text>
+    <text x="215" y="178" font-size="18" fill="#cbd5e1">swap vague claims for numbers</text>
+    <rect x="435" y="80" width="330" height="150" rx="14" fill="#1e293b" stroke="#22c55e"/>
+    <text x="600" y="140" font-size="26" font-weight="700" fill="#86efac">cite sources</text>
+    <text x="600" y="178" font-size="18" fill="#cbd5e1">link the claim to where it came from</text>
+    <rect x="820" y="80" width="330" height="150" rx="14" fill="#1e293b" stroke="#f59e0b"/>
+    <text x="985" y="140" font-size="26" font-weight="700" fill="#fcd34d">add quotations</text>
+    <text x="985" y="178" font-size="18" fill="#cbd5e1">quote credible people and docs</text>
+    <text x="600" y="272" font-size="16" fill="#94a3b8">see papers.md and the arxiv abstract for the full list and results</text>
+  </g>
+</svg>

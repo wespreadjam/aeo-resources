@@ -6,7 +6,7 @@
 [arxiv 2311.09735](https://arxiv.org/abs/2311.09735) · [princeton page](https://collaborate.princeton.edu/en/publications/geo-generative-engine-optimization/)
 
 - introduces geo-bench (~10k queries, 9 domains)
-- targeted tactics: +22–41% citations
+- targeted tactics: up to 40% higher visibility in generative engine responses (per the abstract)
 - strongest: **statistics addition, cite sources, quotation addition**
 - weakest: keyword stuffing, fluency rewrites
 

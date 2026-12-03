@@ -4,24 +4,53 @@
 
 # aeo resources 2026
 
-geo = seo for ai answers. chatgpt, perplexity, claude, google ai overviews.
+aeo (answer engine optimization), also called geo (generative engine optimization), is seo for ai answers: chatgpt, perplexity, claude, gemini, google ai overviews.
 
-question changed from "do i rank" to "does the model cite me."
+the question changed from "do i rank" to "does the model cite me."
 
 <img src="./assets/stack.svg" alt="seo: rank on a page. aeo: get cited in the answer." width="100%">
 
-## files
+## contents
 
-- [aeo.md](./aeo.md) — aeo links, videos, loop diagram
-- [what-is-geo.md](./what-is-geo.md)
-- [geo-for-devtool-founders.md](./geo-for-devtool-founders.md)
-- [geo-vs-seo.md](./geo-vs-seo.md)
-- [how-ai-engines-cite.md](./how-ai-engines-cite.md)
-- [papers.md](./papers.md)
-- [practical.md](./practical.md)
-- [articles.md](./articles.md)
-- [tools.md](./tools.md)
-- [glossary.md](./glossary.md)
+- [start with a video](#start-with-a-video)
+- [how an answer gets built](#how-an-answer-gets-built)
+- [the loop](#the-loop)
+- [tactics](#tactics)
+- [why it matters](#why-it-matters)
+- [pick a reading path](#pick-a-reading-path)
+- [files](#files)
+- [faq](#faq)
+
+## start with a video
+
+[![the ultimate guide to aeo: how to get chatgpt to recommend your product, ethan smith (graphite) on lenny's podcast](https://img.youtube.com/vi/iT7kq-R3Gjc/hqdefault.jpg)](https://www.youtube.com/watch?v=iT7kq-R3Gjc)
+
+**the ultimate guide to aeo: how to get chatgpt to recommend your product.** ethan smith (graphite) on lenny's podcast.
+
+more to watch:
+
+| | | |
+|---|---|---|
+| [![ahrefs: what is aeo?](https://img.youtube.com/vi/MLKgbeDeCxU/mqdefault.jpg)](https://www.youtube.com/watch?v=MLKgbeDeCxU)<br>ahrefs aeo course: what is aeo? | [![complete ai seo course for beginners](https://img.youtube.com/vi/uza9GX0E2mw/mqdefault.jpg)](https://www.youtube.com/watch?v=uza9GX0E2mw)<br>complete ai seo course for beginners (ahrefs, 86 min) | [![hubspot academy: aeo](https://img.youtube.com/vi/KdSXVkS1tvs/mqdefault.jpg)](https://www.youtube.com/watch?v=KdSXVkS1tvs)<br>how to show up in chatgpt and perplexity (hubspot academy) |
+
+full list in [aeo.md](./aeo.md#videos).
+
+## how an answer gets built
+
+a generative engine takes a question, pulls in sources, writes one answer, and credits some of them. getting into that credited set is the whole game. the geo paper frames it the same way: engines gather information from multiple sources and summarize it with an llm ([arxiv 2311.09735](https://arxiv.org/abs/2311.09735)).
+
+```mermaid
+sequenceDiagram
+  participant U as buyer
+  participant E as answer engine
+  participant W as web + index
+  U->>E: asks a question
+  E->>W: retrieves candidate sources
+  W-->>E: pages, docs, threads, videos
+  E->>E: summarizes with an llm
+  E-->>U: one answer + citations
+  Note over U,W: aeo = being in the sources the engine picks
+```
 
 ## the loop
 
@@ -34,13 +63,15 @@ flowchart LR
   E --> C
 ```
 
-## start with a video
+keep the prompt list fixed so you can compare runs. [openaeo](https://github.com/wespreadjam/openaeo) is an open-source claude skill that runs aeo audits.
 
-[![answer engine optimization (aeo) course by ahrefs: what is aeo?](https://img.youtube.com/vi/MLKgbeDeCxU/hqdefault.jpg)](https://www.youtube.com/watch?v=MLKgbeDeCxU)
+## tactics
 
-more videos in [aeo.md](./aeo.md#videos).
+<img src="./assets/tactics.svg" alt="tactics tested in the geo paper: add statistics, cite sources, add quotations" width="100%">
 
-## where to look
+- the princeton paper tests methods like these on geo-bench and reports visibility gains of up to 40%. [arxiv 2311.09735](https://arxiv.org/abs/2311.09735)
+- for crawler access, read the official docs: [google ai features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [openai crawlers](https://developers.openai.com/api/docs/bots), [perplexity crawlers](https://docs.perplexity.ai/docs/resources/perplexity-crawlers).
+- [llms.txt](https://llmstxt.org/) is a proposed convention: a markdown file at your site root that describes the site for llms.
 
 ```mermaid
 mindmap
@@ -51,19 +82,58 @@ mindmap
     do
       citation tactics
       llms.txt
+      crawler access
     check
       official docs
       papers
       openaeo audits
 ```
 
-## facts
+## why it matters
 
 - google searches ended with no click 68% of the time in the us in jan to apr 2026, up from 60% in 2024. [sparktoro via search engine land](https://searchengineland.com/google-zero-click-searches-2026-study-479717)
-- princeton paper: generative engine optimization methods can boost visibility in generative engine responses by up to 40%. [arxiv 2311.09735](https://arxiv.org/abs/2311.09735)
 
 ```mermaid
 pie showData title us google searches, jan to apr 2026 (%)
   "ended with no click" : 68
   "led to a click" : 32
 ```
+
+```mermaid
+xychart-beta
+  title "us google searches that ended with no click (%)"
+  x-axis ["2024", "jan-apr 2026"]
+  y-axis "% of searches" 0 --> 100
+  bar [60, 68]
+```
+
+## pick a reading path
+
+<img src="./assets/paths.svg" alt="reading paths: 10 minutes, 1 hour, deep dive" width="100%">
+
+## files
+
+| file | what is in it |
+|---|---|
+| [aeo.md](./aeo.md) | aeo links, videos, official docs, research |
+| [what-is-geo.md](./what-is-geo.md) | the short definition |
+| [geo-for-devtool-founders.md](./geo-for-devtool-founders.md) | geo for developer tools |
+| [geo-vs-seo.md](./geo-vs-seo.md) | how the two differ |
+| [how-ai-engines-cite.md](./how-ai-engines-cite.md) | how each engine picks sources |
+| [papers.md](./papers.md) | research papers |
+| [practical.md](./practical.md) | things to do |
+| [articles.md](./articles.md) | articles |
+| [tools.md](./tools.md) | tracking tools |
+| [glossary.md](./glossary.md) | terms |
+
+## faq
+
+**is aeo the same as geo?** the terms are used for the same idea. the paper that coined "generative engine optimization" is [arxiv 2311.09735](https://arxiv.org/abs/2311.09735). [glossary.md](./glossary.md) lists the other names.
+
+**do i still need seo?** [geo-vs-seo.md](./geo-vs-seo.md) covers where they overlap and where they split.
+
+**how do i measure progress?** run the same prompts on a schedule and track who is named and which sources are cited. see [tools.md](./tools.md).
+
+## contribute
+
+found a dead link or a claim that no longer matches its source? open an issue or a pull request.

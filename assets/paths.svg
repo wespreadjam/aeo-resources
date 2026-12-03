@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="reading paths: 10 minutes, 1 hour, deep dive">
+  <rect width="1200" height="280" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="40" y="40" width="340" height="190" rx="14" fill="#e0e7ff"/>
+    <text x="210" y="85" font-size="28" font-weight="700" fill="#1e3a8a">10 minutes</text>
+    <text x="210" y="130" font-size="19" fill="#1e3a8a">what-is-geo.md</text>
+    <text x="210" y="160" font-size="19" fill="#1e3a8a">geo-vs-seo.md</text>
+    <text x="210" y="190" font-size="19" fill="#1e3a8a">glossary.md</text>
+    <rect x="430" y="40" width="340" height="190" rx="14" fill="#dcfce7"/>
+    <text x="600" y="85" font-size="28" font-weight="700" fill="#14532d">1 hour</text>
+    <text x="600" y="130" font-size="19" fill="#14532d">aeo.md videos</text>
+    <text x="600" y="160" font-size="19" fill="#14532d">how-ai-engines-cite.md</text>
+    <text x="600" y="190" font-size="19" fill="#14532d">practical.md</text>
+    <rect x="820" y="40" width="340" height="190" rx="14" fill="#fef3c7"/>
+    <text x="990" y="85" font-size="28" font-weight="700" fill="#78350f">deep dive</text>
+    <text x="990" y="130" font-size="19" fill="#78350f">papers.md</text>
+    <text x="990" y="160" font-size="19" fill="#78350f">articles.md</text>
+    <text x="990" y="190" font-size="19" fill="#78350f">tools.md + openaeo</text>
+  </g>
+</svg>

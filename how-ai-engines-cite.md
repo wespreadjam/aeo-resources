@@ -21,7 +21,7 @@ only ~11% domain overlap between chatgpt and perplexity. optimize per engine. ([
 - grounded in google index
 - top source: youtube (~23%)
 - win: whatever ranks on google serps + multi-modal
-- kills clicks. 60% of searches end without one.
+- kills clicks. 68% of us google searches ended without a click in jan to apr 2026 ([sparktoro via search engine land](https://searchengineland.com/google-zero-click-searches-2026-study-479717)).
 
 ## claude
 
