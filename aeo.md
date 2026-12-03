@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/banner.svg" alt="aeo resources 2026" width="100%"></p>
+
 # aeo resources 2026
 
 ![links](https://img.shields.io/badge/links-curated-blue) ![year](https://img.shields.io/badge/year-2026-black) ![topic](https://img.shields.io/badge/topic-aeo%20%2F%20geo-green)
@@ -19,8 +21,8 @@ flowchart LR
 
 | | |
 |---|---|
-| [![answer engine optimization (aeo) course by ahrefs: what is aeo?](https://img.youtube.com/vi/MLKgbeDeCxU/hqdefault.jpg)](https://www.youtube.com/watch?v=MLKgbeDeCxU)<br>answer engine optimization (aeo) course by ahrefs: what is aeo? | [![ai seo course for beginners: complete aeo tutorial](https://img.youtube.com/vi/uza9GX0E2mw/hqdefault.jpg)](https://www.youtube.com/watch?v=uza9GX0E2mw)<br>ai seo course for beginners: complete aeo tutorial |
-| [![the ultimate guide to aeo: how to get chatgpt to recommend your product (ethan smith, graphite)](https://img.youtube.com/vi/iT7kq-R3Gjc/hqdefault.jpg)](https://www.youtube.com/watch?v=iT7kq-R3Gjc)<br>the ultimate guide to aeo: how to get chatgpt to recommend your product (ethan smith, graphite) | [![answer engine optimization (aeo): how to show up in chatgpt and perplexity](https://img.youtube.com/vi/KdSXVkS1tvs/hqdefault.jpg)](https://www.youtube.com/watch?v=KdSXVkS1tvs)<br>answer engine optimization (aeo): how to show up in chatgpt and perplexity |
+| [![answer engine optimization (aeo) course by ahrefs: what is aeo?](https://img.youtube.com/vi/MLKgbeDeCxU/hqdefault.jpg)](https://www.youtube.com/watch?v=MLKgbeDeCxU)<br>answer engine optimization (aeo) course by ahrefs: what is aeo? | [![complete ai seo course for beginners: learn aeo in 86 minutes](https://img.youtube.com/vi/uza9GX0E2mw/hqdefault.jpg)](https://www.youtube.com/watch?v=uza9GX0E2mw)<br>complete ai seo course for beginners: learn aeo in 86 minutes |
+| [![the ultimate guide to aeo: how to get chatgpt to recommend your product (ethan smith, graphite, lenny's podcast)](https://img.youtube.com/vi/iT7kq-R3Gjc/hqdefault.jpg)](https://www.youtube.com/watch?v=iT7kq-R3Gjc)<br>the ultimate guide to aeo: how to get chatgpt to recommend your product (ethan smith, graphite, lenny's podcast) | [![answer engine optimization (aeo): how to show up in chatgpt and perplexity (hubspot academy)](https://img.youtube.com/vi/KdSXVkS1tvs/hqdefault.jpg)](https://www.youtube.com/watch?v=KdSXVkS1tvs)<br>answer engine optimization (aeo): how to show up in chatgpt and perplexity (hubspot academy) |
 | [![how to optimize content for ai search engines (ahrefs aeo course 3.1)](https://img.youtube.com/vi/5OccF4g0UKI/hqdefault.jpg)](https://www.youtube.com/watch?v=5OccF4g0UKI)<br>how to optimize content for ai search engines (ahrefs aeo course 3.1) | [![your aeo strategy + action plan checklist (ahrefs aeo course 4.2)](https://img.youtube.com/vi/Y_QrXGeNfQU/hqdefault.jpg)](https://www.youtube.com/watch?v=Y_QrXGeNfQU)<br>your aeo strategy + action plan checklist (ahrefs aeo course 4.2) |
 
 ## start here
@@ -51,10 +53,11 @@ flowchart LR
 
 ## research
 - [GEO: Generative Engine Optimization (arXiv)](https://arxiv.org/abs/2311.09735)
-- [GEO paper, KDD 2024 (ACM)](https://dl.acm.org/doi/10.1145/3637528.3671900)
-- [What generative search engines like and how to optimize web content (arXiv)](https://arxiv.org/abs/2510.11438)
+- [GEO: Generative Engine Optimization, KDD 2024 (ACM)](https://dl.acm.org/doi/10.1145/3637528.3671900)
+- [What Generative Search Engines Like and How to Optimize Web Content Cooperatively (arXiv)](https://arxiv.org/abs/2510.11438)
 - [Generative Engine Optimization: How to Dominate AI Search (arXiv)](https://arxiv.org/abs/2509.08919)
 - [GEO-optim/GEO code](https://github.com/GEO-optim/GEO)
 
 ## tools
 - [openaeo: open-source Claude skill that runs AEO audits](https://github.com/wespreadjam/openaeo)
+
