@@ -1,4 +1,4 @@
-# geo-resources
+# aeo resources 2026
 
 geo = seo for ai answers. chatgpt, perplexity, claude, google ai overviews.
 
@@ -6,6 +6,7 @@ question changed from "do i rank" to "does the model cite me."
 
 ## files
 
+- [aeo.md](./aeo.md) — aeo links, videos, loop diagram
 - [what-is-geo.md](./what-is-geo.md)
 - [geo-for-devtool-founders.md](./geo-for-devtool-founders.md)
 - [geo-vs-seo.md](./geo-vs-seo.md)
