@@ -10,6 +10,7 @@ descriptions from public pages. not independent benchmarks.
 - [airops](https://www.airops.com/) — content ops heavy
 - [gauge](https://www.withgauge.com/) — splits chat (buyers) from agents (coding tools). unique.
 - [jam](https://jam.so/) — chat + workflow + opens github prs with fixes
+- [marsell](https://getmarsell.com/ai-search-visibility) — tracks 5 engines weekly + citation gaps, fact-checked pages, cms/pr publishing, and mcp server
 
 ## track only
 
