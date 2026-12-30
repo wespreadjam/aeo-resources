@@ -11,6 +11,9 @@ descriptions from public pages. not independent benchmarks.
 - [gauge](https://www.withgauge.com/) — splits chat (buyers) from agents (coding tools). unique.
 - [jam](https://jam.so/) — chat + workflow + opens github prs with fixes
 
+- [beox](https://beox.kr/) — tracks chatgpt, gemini, perplexity, claude, google ai overviews, and naver ai briefing; separates brand mention rate from official url citation rate
+
+
 ## track only
 
 - [athenahq](https://www.athenahq.ai/)
